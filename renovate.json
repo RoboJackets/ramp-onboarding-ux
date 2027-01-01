@@ -115,6 +115,15 @@
                 "enabled": true
             },
             "groupName": "elm"
+        },
+        {
+            "matchDepNames": [
+                "jfmengels/elm-review**"
+            ],
+            "major": {
+                "enabled": true
+            },
+            "groupName": "elm-review"
         }
     ],
     "customManagers": [
